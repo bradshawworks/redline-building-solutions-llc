@@ -1,0 +1,1341 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Redline Building Solutions LLC | Custom Home Builder &amp; Remodeler in Longview, TX</title>
+  <meta name="description" content="Redline Building Solutions LLC is a Longview, TX total home building contractor specializing in custom new builds, whole-home remodels, additions, and renovations across Longview, Tyler, Gilmer, Marshall, Mineola, Lindale, and East Texas." />
+  <meta name="keywords" content="Redline Building Solutions LLC, Longview TX home builder, custom homes Longview, home remodeler East Texas, new builds Tyler TX, Gilmer TX contractor, Marshall TX builder, Mineola TX remodeling, Lindale TX home construction, Brandon Reeves, Stephani Reeves" />
+  <meta name="author" content="Redline Building Solutions LLC" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://redlinebuildingsolutions.com/" />
+
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Redline Building Solutions LLC" />
+  <meta property="og:title" content="Redline Building Solutions LLC | Custom Home Builder &amp; Remodeler in Longview, TX" />
+  <meta property="og:description" content="Total home building contractor in Longview, TX serving Longview, Tyler, Gilmer, Marshall, Mineola, Lindale, and surrounding East Texas communities with new builds, remodels, and more." />
+  <meta property="og:image" content="logo.jpg" />
+  <meta property="og:image:alt" content="Redline Building Solutions LLC Logo" />
+  <meta property="og:url" content="https://redlinebuildingsolutions.com/" />
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Redline Building Solutions LLC | Custom Home Builder &amp; Remodeler in Longview, TX" />
+  <meta name="twitter:description" content="New builds, remodels, and total home construction in Longview, Tyler, Gilmer, Marshall, Mineola, Lindale, and East Texas." />
+  <meta name="twitter:image" content="logo.jpg" />
+  <meta name="twitter:image:alt" content="Redline Building Solutions LLC Logo" />
+
+  <!-- Structured Data: HomeAndConstructionBusiness -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "name": "Redline Building Solutions LLC",
+      "description": "Total home building contractor based in Longview, TX offering custom new builds, full-home remodels, additions, and renovations throughout East Texas.",
+      "url": "https://redlinebuildingsolutions.com/",
+      "telephone": "+1-903-399-4446",
+      "email": "redlinebuildingsolutionsllc@yahoo.com",
+      "image": "logo.jpg",
+      "logo": "logo.jpg",
+      "foundingDate": "2025-08",
+      "founder": [
+        {
+          "@type": "Person",
+          "name": "Brandon Reeves"
+        },
+        {
+          "@type": "Person",
+          "name": "Stephani Reeves"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Longview",
+        "addressRegion": "TX",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Longview, TX" },
+        { "@type": "City", "name": "Tyler, TX" },
+        { "@type": "City", "name": "Gilmer, TX" },
+        { "@type": "City", "name": "Marshall, TX" },
+        { "@type": "City", "name": "Mineola, TX" },
+        { "@type": "City", "name": "Lindale, TX" },
+        { "@type": "AdministrativeArea", "name": "East Texas" }
+      ]
+    }
+  </script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Inter"', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', '"Inter"', 'sans-serif'],
+          },
+          colors: {
+            redline: {
+              DEFAULT: '#D91B24',
+              dark: '#B0121A',
+              light: '#FDF2F2',
+            },
+            charcoal: {
+              950: '#0B0B0C',
+              900: '#141416',
+              800: '#1E1E22',
+              700: '#2D2D33',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Base Architectural Styling */
+    body {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      color: #141416;
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-display,
+    input, textarea, select, button, label {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    }
+
+    /* Full-Width Hero Background referencing herobg.jpg */
+    .hero-bg {
+      background-color: #141416;
+      background-image:
+        linear-gradient(100deg, rgba(11, 11, 12, 0.90) 0%, rgba(20, 20, 22, 0.72) 55%, rgba(20, 20, 22, 0.45) 100%),
+        url('herobg.jpg');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+    }
+
+    /* Stretching Crimson Accent Lines */
+    .redline-stretch {
+      display: block;
+      height: 4px;
+      width: 180px;
+      background-color: #D91B24;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 1.85s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .redline-stretch.is-visible {
+      transform: scaleX(1);
+    }
+
+    /* Full-Width Animated Redline Dividers between Services */
+    .service-divider {
+      display: block;
+      width: 100%;
+      height: 2px;
+      background-color: #D91B24;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 2.1s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .service-divider.is-visible {
+      transform: scaleX(1);
+    }
+
+    /* Scroll-triggered reveal animation for Services */
+    .service-row {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .service-row.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Continuous Showcase Marquee Animation */
+    @keyframes marqueeScroll {
+      0% {
+        transform: translate3d(0, 0, 0);
+      }
+      100% {
+        transform: translate3d(-50%, 0, 0);
+      }
+    }
+
+    .showcase-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 38s linear infinite;
+      will-change: transform;
+    }
+
+    .showcase-wrapper:hover .showcase-track,
+    .showcase-wrapper:focus-within .showcase-track {
+      animation-play-state: paused;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .showcase-track {
+        animation: none;
+        flex-wrap: wrap;
+        width: 100%;
+        justify-content: center;
+      }
+      .service-row {
+        opacity: 1;
+        transform: none;
+      }
+      .redline-stretch,
+      .service-divider {
+        transform: scaleX(1);
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-redline selection:text-white">
+
+  <!-- =====================================================================
+       1. WHITE HEADER BAR WITH LOGO & CONTACT BUTTON
+  ====================================================================== -->
+  <header class="sticky top-0 z-50 bg-white border-b border-neutral-200 shadow-sm">
+    <!-- Top Crimson Accent Border -->
+    <div class="h-1.5 w-full bg-redline"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-24 sm:h-28">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center focus:outline-none group" aria-label="Redline Building Solutions LLC Home">
+          <img
+            src="logo.jpg"
+            alt="Redline Building Solutions LLC"
+            class="h-20 sm:h-24 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+            onerror="this.onerror=null; this.style.display='none'; document.getElementById('logo-fallback').classList.remove('hidden');"
+          />
+          <!-- Typographic Fallback if logo.jpg is missing in preview -->
+          <div id="logo-fallback" class="hidden flex flex-col">
+            <span class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight text-charcoal-900">
+              Redline
+            </span>
+            <div class="h-1 w-full bg-redline my-0.5"></div>
+            <span class="text-xs font-semibold tracking-wider uppercase text-neutral-600">
+              Building Solutions LLC
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center space-x-8" aria-label="Primary Navigation">
+          <a href="#services" class="text-sm font-semibold uppercase tracking-wider text-charcoal-900 hover:text-redline transition-colors py-2">
+            Services
+          </a>
+          <a href="#showcase" class="text-sm font-semibold uppercase tracking-wider text-charcoal-900 hover:text-redline transition-colors py-2">
+            Showcase
+          </a>
+          <a href="#about" class="text-sm font-semibold uppercase tracking-wider text-charcoal-900 hover:text-redline transition-colors py-2">
+            About
+          </a>
+          <a href="#service-area" class="text-sm font-semibold uppercase tracking-wider text-charcoal-900 hover:text-redline transition-colors py-2">
+            Service Area
+          </a>
+        </nav>
+
+        <!-- Header Contact CTA & Mobile Hamburger Toggle -->
+        <div class="flex items-center gap-3">
+          <a
+            href="#contact"
+            class="hidden sm:inline-flex items-center justify-center bg-redline hover:bg-redline-dark text-white font-display font-bold text-sm uppercase tracking-wider px-7 py-3.5 rounded-lg transition-colors duration-200 shadow-sm"
+          >
+            Contact
+          </a>
+
+          <!-- Mobile Hamburger Button -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="lg:hidden inline-flex items-center justify-center p-3 rounded-lg text-charcoal-900 hover:bg-neutral-100 focus:outline-none focus:ring-2 focus:ring-redline"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            aria-label="Toggle Menu"
+          >
+            <svg id="menu-icon-open" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="hidden w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-neutral-200">
+      <div class="px-4 pt-3 pb-6 space-y-1">
+        <a href="#services" class="mobile-nav-link block px-3 py-3.5 text-base font-bold uppercase tracking-wider text-charcoal-900 hover:bg-neutral-50 hover:text-redline border-b border-neutral-100">
+          Services
+        </a>
+        <a href="#showcase" class="mobile-nav-link block px-3 py-3.5 text-base font-bold uppercase tracking-wider text-charcoal-900 hover:bg-neutral-50 hover:text-redline border-b border-neutral-100">
+          Showcase
+        </a>
+        <a href="#about" class="mobile-nav-link block px-3 py-3.5 text-base font-bold uppercase tracking-wider text-charcoal-900 hover:bg-neutral-50 hover:text-redline border-b border-neutral-100">
+          About
+        </a>
+        <a href="#service-area" class="mobile-nav-link block px-3 py-3.5 text-base font-bold uppercase tracking-wider text-charcoal-900 hover:bg-neutral-50 hover:text-redline">
+          Service Area
+        </a>
+        <div class="pt-4">
+          <a
+            href="#contact"
+            class="mobile-nav-link block w-full text-center bg-redline hover:bg-redline-dark text-white font-display font-bold text-base uppercase tracking-wider py-3.5 rounded-lg transition-colors"
+          >
+            Contact
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       2. HERO SECTION (herobg.jpg + MODERN SANS-SERIF "Dream. Plan. Build.")
+  ====================================================================== -->
+  <section id="top" class="relative hero-bg min-h-[76vh] lg:min-h-[82vh] flex items-center">
+    <!-- Preload check for herobg.jpg fallback -->
+    <img
+      src="herobg.jpg"
+      alt=""
+      aria-hidden="true"
+      class="hidden"
+      onerror="document.querySelector('.hero-bg').style.backgroundImage='linear-gradient(100deg, rgba(11,11,12,0.92) 0%, rgba(26,22,20,0.84) 100%), url(https://placehold.co/1920x1080/1C1917/FFFFFF?text=Redline+Building+Solutions+LLC)'"
+    />
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 w-full">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        <div class="lg:col-span-8">
+          <h1 class="font-display font-extrabold text-5xl sm:text-6xl md:text-7xl lg:text-[5.25rem] tracking-[-0.03em] leading-[1.04] drop-shadow-sm">
+            <span class="text-white">Dream.</span>
+            <span class="text-white mx-1.5 sm:mx-2.5">Plan.</span>
+            <span class="text-[#dc2626]">Build.</span>
+          </h1>
+
+          <p class="mt-6 max-w-2xl text-base sm:text-lg md:text-xl font-normal text-neutral-200 leading-relaxed">
+            A total home building contractor based in Longview, TX—delivering custom homes, full-scale remodels, and everything in between across East Texas.
+          </p>
+
+          <div class="mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+            <a
+              href="#contact"
+              class="inline-flex items-center justify-center bg-redline hover:bg-redline-dark text-white font-display font-bold text-base tracking-wide px-8 py-4 rounded-lg transition-colors duration-200 shadow-lg"
+            >
+              Start Your Project
+            </a>
+            <a
+              href="tel:9033994446"
+              class="inline-flex items-center justify-center bg-white/10 hover:bg-white hover:text-charcoal-900 text-white border border-white/35 backdrop-blur-sm font-display font-bold text-base tracking-wide px-8 py-4 rounded-lg transition-colors duration-200"
+            >
+              903-399-4446
+            </a>
+          </div>
+        </div>
+
+        <!-- Right-Side Hero Logo (logo.jpg without box or red line) -->
+        <div class="lg:col-span-4 flex justify-start lg:justify-end">
+          <img
+            src="logo.jpg"
+            alt="Redline Building Solutions LLC Logo"
+            class="w-full max-w-xs sm:max-w-sm h-auto max-h-56 object-contain drop-shadow-xl"
+            onerror="this.onerror=null; this.style.display='none'; document.getElementById('hero-logo-fallback').classList.remove('hidden');"
+          />
+          <div id="hero-logo-fallback" class="hidden py-6 text-center">
+            <p class="font-display font-extrabold text-3xl text-white tracking-tight">
+              Redline
+            </p>
+            <p class="font-display font-semibold text-xs uppercase tracking-widest text-neutral-300 mt-1">
+              Building Solutions LLC
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Crimson Accent Rule -->
+    <div class="absolute bottom-0 left-0 right-0 h-1.5 bg-redline"></div>
+  </section>
+
+  <!-- =====================================================================
+       3. SERVICES SECTION
+       (No subheaders, NO cards, NO icons, NO numbers; full-width animated redlines)
+  ====================================================================== -->
+  <section id="services" class="py-24 sm:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mb-14 sm:mb-16">
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl text-charcoal-900 tracking-tight">
+          What We Build
+        </h2>
+      </div>
+
+      <div>
+        <span class="service-divider"></span>
+
+        <!-- Service 1 -->
+        <div class="service-row py-9 sm:py-11 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-10 items-baseline">
+          <div class="lg:col-span-5">
+            <h3 class="font-display font-bold text-2xl sm:text-3xl text-charcoal-900 tracking-tight">
+              Custom Home Construction
+            </h3>
+          </div>
+          <div class="lg:col-span-7">
+            <p class="text-base sm:text-lg text-neutral-600 leading-relaxed">
+              Full turnkey custom home construction tailored to your land, lifestyle, and floor plan. From site prep, concrete slabs, and framing to roofing, millwork, and final finishes, we manage every stage from blueprint to move-in day.
+            </p>
+          </div>
+        </div>
+
+        <span class="service-divider"></span>
+
+        <!-- Service 2 -->
+        <div class="service-row py-9 sm:py-11 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-10 items-baseline">
+          <div class="lg:col-span-5">
+            <h3 class="font-display font-bold text-2xl sm:text-3xl text-charcoal-900 tracking-tight">
+              Whole-Home Remodeling &amp; Renovations
+            </h3>
+          </div>
+          <div class="lg:col-span-7">
+            <p class="text-base sm:text-lg text-neutral-600 leading-relaxed">
+              Comprehensive structural and interior renovations that modernize aging homes, open up living spaces, upgrade mechanical and electrical systems, and elevate comfort across every room.
+            </p>
+          </div>
+        </div>
+
+        <span class="service-divider"></span>
+
+        <!-- Service 3 -->
+        <div class="service-row py-9 sm:py-11 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-10 items-baseline">
+          <div class="lg:col-span-5">
+            <h3 class="font-display font-bold text-2xl sm:text-3xl text-charcoal-900 tracking-tight">
+              Kitchen &amp; Bath Transformations
+            </h3>
+          </div>
+          <div class="lg:col-span-7">
+            <p class="text-base sm:text-lg text-neutral-600 leading-relaxed">
+              Custom cabinetry, stone countertops, oversized islands, walk-in tile showers, flooring, and custom lighting designed around everyday durability and clean architectural warmth.
+            </p>
+          </div>
+        </div>
+
+        <span class="service-divider"></span>
+
+        <!-- Service 4 -->
+        <div class="service-row py-9 sm:py-11 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-10 items-baseline">
+          <div class="lg:col-span-5">
+            <h3 class="font-display font-bold text-2xl sm:text-3xl text-charcoal-900 tracking-tight">
+              Additions, Barndominiums &amp; Outdoor Living
+            </h3>
+          </div>
+          <div class="lg:col-span-7">
+            <p class="text-base sm:text-lg text-neutral-600 leading-relaxed">
+              Seamless primary suite additions, custom barndominium residences, vaulted wood-beam porches, and covered outdoor kitchens engineered to blend naturally with your property.
+            </p>
+          </div>
+        </div>
+
+        <span class="service-divider"></span>
+
+        <!-- Service 5 -->
+        <div class="service-row py-9 sm:py-11 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-10 items-baseline">
+          <div class="lg:col-span-5">
+            <h3 class="font-display font-bold text-2xl sm:text-3xl text-charcoal-900 tracking-tight">
+              Pre-Construction Planning &amp; Design-Build
+            </h3>
+          </div>
+          <div class="lg:col-span-7">
+            <p class="text-base sm:text-lg text-neutral-600 leading-relaxed">
+              Transparent budgeting, floor plan refinement, material selections, and schedule coordination before ground is broken so you have clarity and confidence at every milestone.
+            </p>
+          </div>
+        </div>
+
+        <span class="service-divider"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       4. CONTINUOUSLY ANIMATED SHOWCASE SECTION (s1.jpg - s6.jpg, NO CAPTIONS)
+  ====================================================================== -->
+  <section id="showcase" class="py-24 sm:py-32 bg-charcoal-950 text-white overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
+      <span class="redline-stretch mb-5"></span>
+      <h2 class="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl text-white tracking-tight">
+        Project Showcase
+      </h2>
+    </div>
+
+    <!-- Continuous Horizontal Marquee -->
+    <div class="showcase-wrapper relative w-full overflow-hidden py-2">
+      <div id="showcase-track" class="showcase-track gap-6 px-3">
+        <!-- Set 1 (s1.jpg - s6.jpg) -->
+        <button
+          type="button"
+          data-index="0"
+          class="showcase-item group relative flex-shrink-0 w-72 sm:w-96 md:w-[440px] aspect-[4/3] rounded-xl overflow-hidden bg-charcoal-800 border border-neutral-800 focus:outline-none focus:ring-2 focus:ring-redline"
+          aria-label="View showcase image 1"
+        >
+          <img
+            src="s1.jpg"
+            alt=""
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            onerror="this.onerror=null; this.src='https://placehold.co/800x600/222226/FFFFFF?text=Project+1';"
+          />
+        </button>
+
+        <button
+          type="button"
+          data-index="1"
+          class="showcase-item group relative flex-shrink-0 w-72 sm:w-96 md:w-[440px] aspect-[4/3] rounded-xl overflow-hidden bg-charcoal-800 border border-neutral-800 focus:outline-none focus:ring-2 focus:ring-redline"
+          aria-label="View showcase image 2"
+        >
+          <img
+            src="s2.jpg"
+            alt=""
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            onerror="this.onerror=null; this.src='https://placehold.co/800x600/222226/FFFFFF?text=Project+2';"
+          />
+        </button>
+
+        <button
+          type="button"
+          data-index="2"
+          class="showcase-item group relative flex-shrink-0 w-72 sm:w-96 md:w-[440px] aspect-[4/3] rounded-xl overflow-hidden bg-charcoal-800 border border-neutral-800 focus:outline-none focus:ring-2 focus:ring-redline"
+          aria-label="View showcase image 3"
+        >
+          <img
+            src="s3.jpg"
+            alt=""
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            onerror="this.onerror=null; this.src='https://placehold.co/800x600/222226/FFFFFF?text=Project+3';"
+          />
+        </button>
+
+        <button
+          type="button"
+          data-index="3"
+          class="showcase-item group relative flex-shrink-0 w-72 sm:w-96 md:w-[440px] aspect-[4/3] rounded-xl overflow-hidden bg-charcoal-800 border border-neutral-800 focus:outline-none focus:ring-2 focus:ring-redline"
+          aria-label="View showcase image 4"
+        >
+          <img
+            src="s4.jpg"
+            alt=""
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            onerror="this.onerror=null; this.src='https://placehold.co/800x600/222226/FFFFFF?text=Project+4';"
+          />
+        </button>
+
+        <button
+          type="button"
+          data-index="4"
+          class="showcase-item group relative flex-shrink-0 w-72 sm:w-96 md:w-[440px] aspect-[4/3] rounded-xl overflow-hidden bg-charcoal-800 border border-neutral-800 focus:outline-none focus:ring-2 focus:ring-redline"
+          aria-label="View showcase image 5"
+        >
+          <img
+            src="s5.jpg"
+            alt=""
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            onerror="this.onerror=null; this.src='https://placehold.co/800x600/222226/FFFFFF?text=Project+5';"
+          />
+        </button>
+
+        <button
+          type="button"
+          data-index="5"
+          class="showcase-item group relative flex-shrink-0 w-72 sm:w-96 md:w-[440px] aspect-[4/3] rounded-xl overflow-hidden bg-charcoal-800 border border-neutral-800 focus:outline-none focus:ring-2 focus:ring-redline"
+          aria-label="View showcase image 6"
+        >
+          <img
+            src="s6.jpg"
+            alt=""
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            onerror="this.onerror=null; this.src='https://placehold.co/800x600/222226/FFFFFF?text=Project+6';"
+          />
+        </button>
+
+        <!-- Duplicate Set 2 for Seamless Infinite Loop -->
+        <button
+          type="button"
+          data-index="0"
+          aria-hidden="true"
+          tabindex="-1"
+          class="showcase-item group relative flex-shrink-0 w-72 sm:w-96 md:w-[440px] aspect-[4/3] rounded-xl overflow-hidden bg-charcoal-800 border border-neutral-800 focus:outline-none"
+        >
+          <img
+            src="s1.jpg"
+            alt=""
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            onerror="this.onerror=null; this.src='https://placehold.co/800x600/222226/FFFFFF?text=Project+1';"
+          />
+        </button>
+
+        <button
+          type="button"
+          data-index="1"
+          aria-hidden="true"
+          tabindex="-1"
+          class="showcase-item group relative flex-shrink-0 w-72 sm:w-96 md:w-[440px] aspect-[4/3] rounded-xl overflow-hidden bg-charcoal-800 border border-neutral-800 focus:outline-none"
+        >
+          <img
+            src="s2.jpg"
+            alt=""
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            onerror="this.onerror=null; this.src='https://placehold.co/800x600/222226/FFFFFF?text=Project+2';"
+          />
+        </button>
+
+        <button
+          type="button"
+          data-index="2"
+          aria-hidden="true"
+          tabindex="-1"
+          class="showcase-item group relative flex-shrink-0 w-72 sm:w-96 md:w-[440px] aspect-[4/3] rounded-xl overflow-hidden bg-charcoal-800 border border-neutral-800 focus:outline-none"
+        >
+          <img
+            src="s3.jpg"
+            alt=""
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            onerror="this.onerror=null; this.src='https://placehold.co/800x600/222226/FFFFFF?text=Project+3';"
+          />
+        </button>
+
+        <button
+          type="button"
+          data-index="3"
+          aria-hidden="true"
+          tabindex="-1"
+          class="showcase-item group relative flex-shrink-0 w-72 sm:w-96 md:w-[440px] aspect-[4/3] rounded-xl overflow-hidden bg-charcoal-800 border border-neutral-800 focus:outline-none"
+        >
+          <img
+            src="s4.jpg"
+            alt=""
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            onerror="this.onerror=null; this.src='https://placehold.co/800x600/222226/FFFFFF?text=Project+4';"
+          />
+        </button>
+
+        <button
+          type="button"
+          data-index="4"
+          aria-hidden="true"
+          tabindex="-1"
+          class="showcase-item group relative flex-shrink-0 w-72 sm:w-96 md:w-[440px] aspect-[4/3] rounded-xl overflow-hidden bg-charcoal-800 border border-neutral-800 focus:outline-none"
+        >
+          <img
+            src="s5.jpg"
+            alt=""
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            onerror="this.onerror=null; this.src='https://placehold.co/800x600/222226/FFFFFF?text=Project+5';"
+          />
+        </button>
+
+        <button
+          type="button"
+          data-index="5"
+          aria-hidden="true"
+          tabindex="-1"
+          class="showcase-item group relative flex-shrink-0 w-72 sm:w-96 md:w-[440px] aspect-[4/3] rounded-xl overflow-hidden bg-charcoal-800 border border-neutral-800 focus:outline-none"
+        >
+          <img
+            src="s6.jpg"
+            alt=""
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            onerror="this.onerror=null; this.src='https://placehold.co/800x600/222226/FFFFFF?text=Project+6';"
+          />
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5. ABOUT BRANDON & STEPHANI REEVES (owner.jpg, NO SUBHEADERS)
+  ====================================================================== -->
+  <section id="about" class="py-24 sm:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <!-- Framed Owner Photo -->
+        <div class="lg:col-span-5">
+          <div class="relative">
+            <div class="absolute -bottom-3 -right-3 w-full h-full border-2 border-redline rounded-xl pointer-events-none"></div>
+            <div class="relative rounded-xl overflow-hidden bg-neutral-100 shadow-xl aspect-[4/5]">
+              <img
+                src="owner.jpg"
+                alt="Brandon and Stephani Reeves"
+                class="w-full h-full object-cover"
+                onerror="this.onerror=null; this.src='https://placehold.co/800x1000/1E1E22/FFFFFF?text=Brandon+%26+Stephani+Reeves';"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Owners Story & Core Values -->
+        <div class="lg:col-span-7">
+          <span class="redline-stretch mb-5"></span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl text-charcoal-900 tracking-tight mb-6">
+            Brandon &amp; Stephani Reeves
+          </h2>
+
+          <div class="space-y-4 text-base sm:text-lg text-neutral-600 leading-relaxed">
+            <p>
+              Established in August 2025 in Longview, TX, Redline Building Solutions LLC was founded by Brandon and Stephani Reeves with a shared commitment to building quality homes and lasting relationships with the East Texas families who trust them with one of life's biggest investments.
+            </p>
+            <p>
+              <strong class="text-charcoal-900">Brandon Reeves</strong> brings seven years of residential construction experience spanning custom homes, spec residences, renovations, and venue builds—including previously partnering with Tommy Daniels to establish Prestigious Custom Homes. From initial planning to final trim, Brandon focuses on structural craftsmanship, functionality, and detail.
+            </p>
+            <p>
+              <strong class="text-charcoal-900">Stephani Reeves</strong> leads business operations, client relationships, and customer experience, ensuring clear communication and smooth coordination from concept to completion.
+            </p>
+          </div>
+
+          <!-- Core Values Pill Strip -->
+          <div class="mt-8 pt-8 border-t border-neutral-200">
+            <div class="flex flex-wrap gap-2.5">
+              <span class="px-4 py-2 rounded-lg bg-neutral-50 text-charcoal-900 font-display font-bold text-sm border border-redline/30 hover:border-redline transition-colors">
+                Quality
+              </span>
+              <span class="px-4 py-2 rounded-lg bg-neutral-50 text-charcoal-900 font-display font-bold text-sm border border-redline/30 hover:border-redline transition-colors">
+                Transparency
+              </span>
+              <span class="px-4 py-2 rounded-lg bg-neutral-50 text-charcoal-900 font-display font-bold text-sm border border-redline/30 hover:border-redline transition-colors">
+                Integrity
+              </span>
+              <span class="px-4 py-2 rounded-lg bg-neutral-50 text-charcoal-900 font-display font-bold text-sm border border-redline/30 hover:border-redline transition-colors">
+                Accountability
+              </span>
+              <span class="px-4 py-2 rounded-lg bg-neutral-50 text-charcoal-900 font-display font-bold text-sm border border-redline/30 hover:border-redline transition-colors">
+                Relationships
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       6. SLIM GOOGLE MAPS & SERVICE AREA SECTION (NO SUBHEADERS)
+  ====================================================================== -->
+  <section id="service-area" class="py-12 sm:py-14 bg-neutral-100 border-y border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <!-- Communities Served -->
+        <div class="lg:col-span-5">
+          <span class="redline-stretch mb-4"></span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-charcoal-900 tracking-tight mb-4">
+            Serving East Texas
+          </h2>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3.5 py-1.5 rounded-lg bg-white border border-neutral-300 text-sm font-semibold text-charcoal-900">Longview</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-white border border-neutral-300 text-sm font-semibold text-charcoal-900">Tyler</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-white border border-neutral-300 text-sm font-semibold text-charcoal-900">Gilmer</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-white border border-neutral-300 text-sm font-semibold text-charcoal-900">Marshall</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-white border border-neutral-300 text-sm font-semibold text-charcoal-900">Mineola</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-white border border-neutral-300 text-sm font-semibold text-charcoal-900">Lindale</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-charcoal-900 text-white text-sm font-semibold">&amp; Surrounding Communities</span>
+          </div>
+        </div>
+
+        <!-- Compact Embedded Google Map (240px height) -->
+        <div class="lg:col-span-7">
+          <div class="w-full h-[240px] rounded-xl overflow-hidden shadow-md border border-neutral-300 bg-neutral-200">
+            <iframe
+              title="Redline Building Solutions LLC Service Area - Longview, TX"
+              src="https://www.google.com/maps?q=Longview,+TX&z=10&output=embed"
+              width="100%"
+              height="240"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       7. CONTACT SECTION (MULTI-SELECT CHECK BUTTONS + EMAIL / TEXT DISPATCH)
+  ====================================================================== -->
+  <section id="contact" class="py-24 sm:py-32 bg-charcoal-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        <!-- Direct Contact Information -->
+        <div class="lg:col-span-5">
+          <span class="redline-stretch mb-5"></span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl text-white tracking-tight mb-8">
+            Let's Build Together
+          </h2>
+
+          <div class="space-y-6">
+            <div>
+              <span class="block text-xs font-bold uppercase tracking-wider text-neutral-400 mb-1">
+                Phone / Text
+              </span>
+              <a
+                href="tel:9033994446"
+                class="font-display font-extrabold text-2xl sm:text-3xl text-white hover:text-redline transition-colors"
+              >
+                903-399-4446
+              </a>
+            </div>
+
+            <div>
+              <span class="block text-xs font-bold uppercase tracking-wider text-neutral-400 mb-1">
+                Email
+              </span>
+              <a
+                href="mailto:redlinebuildingsolutionsllc@yahoo.com"
+                class="font-display font-bold text-base sm:text-lg text-white hover:text-redline transition-colors break-all"
+              >
+                redlinebuildingsolutionsllc@yahoo.com
+              </a>
+            </div>
+
+            <div>
+              <span class="block text-xs font-bold uppercase tracking-wider text-neutral-400 mb-1">
+                Location
+              </span>
+              <p class="font-display font-semibold text-lg text-neutral-200">
+                Longview, TX &amp; East Texas
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Inquiry Form -->
+        <div class="lg:col-span-7">
+          <div class="font-display bg-white text-charcoal-900 rounded-xl p-6 sm:p-10 shadow-2xl border-t-4 border-redline">
+            <h3 class="font-display font-extrabold text-2xl text-charcoal-900 mb-6">
+              Request an Estimate
+            </h3>
+
+            <!-- Feedback Message Box -->
+            <div id="form-feedback" class="hidden mb-6 p-4 rounded-lg bg-emerald-50 border-l-4 border-emerald-600 text-emerald-900 text-sm">
+              <p id="feedback-title" class="font-bold">Project Inquiry Ready</p>
+              <p id="feedback-message" class="mt-1"></p>
+            </div>
+
+            <form id="contact-form" class="font-display space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="client-name" class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
+                    Full Name *
+                  </label>
+                  <input
+                    type="text"
+                    id="client-name"
+                    name="name"
+                    required
+                    placeholder="Your Name"
+                    class="w-full px-4 py-3.5 rounded-lg border border-neutral-300 bg-neutral-50 text-charcoal-900 font-medium focus:bg-white focus:outline-none focus:border-redline focus:ring-1 focus:ring-redline transition-colors"
+                  />
+                </div>
+
+                <div>
+                  <label for="client-phone" class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
+                    Phone Number *
+                  </label>
+                  <input
+                    type="tel"
+                    id="client-phone"
+                    name="phone"
+                    required
+                    placeholder="(903) 555-0199"
+                    class="w-full px-4 py-3.5 rounded-lg border border-neutral-300 bg-neutral-50 text-charcoal-900 font-medium focus:bg-white focus:outline-none focus:border-redline focus:ring-1 focus:ring-redline transition-colors"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="client-city" class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
+                  City / Community *
+                </label>
+                <input
+                  type="text"
+                  id="client-city"
+                  name="city"
+                  required
+                  placeholder="Longview, Tyler, Gilmer, Marshall, Mineola, Lindale..."
+                  class="w-full px-4 py-3.5 rounded-lg border border-neutral-300 bg-neutral-50 text-charcoal-900 font-medium focus:bg-white focus:outline-none focus:border-redline focus:ring-1 focus:ring-redline transition-colors"
+                />
+              </div>
+
+              <!-- Multi-Select Checkable Pill/Tile Buttons -->
+              <div>
+                <span class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2.5">
+                  Project Scope (Select all that apply)
+                </span>
+                <div id="scope-options" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <label class="scope-chip cursor-pointer select-none flex items-center gap-3 px-4 py-3 rounded-lg border border-neutral-300 bg-neutral-50 hover:border-charcoal-900 transition-colors">
+                    <input type="checkbox" name="scope" value="Custom New Build" class="sr-only scope-checkbox" />
+                    <span class="scope-box w-5 h-5 rounded border-2 border-neutral-400 flex items-center justify-center flex-shrink-0 transition-colors">
+                      <svg class="scope-check hidden w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                      </svg>
+                    </span>
+                    <span class="text-sm font-semibold text-charcoal-900">Custom New Build</span>
+                  </label>
+
+                  <label class="scope-chip cursor-pointer select-none flex items-center gap-3 px-4 py-3 rounded-lg border border-neutral-300 bg-neutral-50 hover:border-charcoal-900 transition-colors">
+                    <input type="checkbox" name="scope" value="Full-Home Remodel" class="sr-only scope-checkbox" />
+                    <span class="scope-box w-5 h-5 rounded border-2 border-neutral-400 flex items-center justify-center flex-shrink-0 transition-colors">
+                      <svg class="scope-check hidden w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                      </svg>
+                    </span>
+                    <span class="text-sm font-semibold text-charcoal-900">Full-Home Remodel</span>
+                  </label>
+
+                  <label class="scope-chip cursor-pointer select-none flex items-center gap-3 px-4 py-3 rounded-lg border border-neutral-300 bg-neutral-50 hover:border-charcoal-900 transition-colors">
+                    <input type="checkbox" name="scope" value="Kitchen / Bath Remodel" class="sr-only scope-checkbox" />
+                    <span class="scope-box w-5 h-5 rounded border-2 border-neutral-400 flex items-center justify-center flex-shrink-0 transition-colors">
+                      <svg class="scope-check hidden w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                      </svg>
+                    </span>
+                    <span class="text-sm font-semibold text-charcoal-900">Kitchen / Bath Remodel</span>
+                  </label>
+
+                  <label class="scope-chip cursor-pointer select-none flex items-center gap-3 px-4 py-3 rounded-lg border border-neutral-300 bg-neutral-50 hover:border-charcoal-900 transition-colors">
+                    <input type="checkbox" name="scope" value="Home Addition" class="sr-only scope-checkbox" />
+                    <span class="scope-box w-5 h-5 rounded border-2 border-neutral-400 flex items-center justify-center flex-shrink-0 transition-colors">
+                      <svg class="scope-check hidden w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                      </svg>
+                    </span>
+                    <span class="text-sm font-semibold text-charcoal-900">Home Addition</span>
+                  </label>
+
+                  <label class="scope-chip cursor-pointer select-none flex items-center gap-3 px-4 py-3 rounded-lg border border-neutral-300 bg-neutral-50 hover:border-charcoal-900 transition-colors">
+                    <input type="checkbox" name="scope" value="Outdoor Living / Shop" class="sr-only scope-checkbox" />
+                    <span class="scope-box w-5 h-5 rounded border-2 border-neutral-400 flex items-center justify-center flex-shrink-0 transition-colors">
+                      <svg class="scope-check hidden w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                      </svg>
+                    </span>
+                    <span class="text-sm font-semibold text-charcoal-900">Outdoor Living / Shop</span>
+                  </label>
+
+                  <label class="scope-chip cursor-pointer select-none flex items-center gap-3 px-4 py-3 rounded-lg border border-neutral-300 bg-neutral-50 hover:border-charcoal-900 transition-colors">
+                    <input type="checkbox" id="scope-other-checkbox" name="scope" value="Other" class="sr-only scope-checkbox" />
+                    <span class="scope-box w-5 h-5 rounded border-2 border-neutral-400 flex items-center justify-center flex-shrink-0 transition-colors">
+                      <svg class="scope-check hidden w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                      </svg>
+                    </span>
+                    <span class="text-sm font-semibold text-charcoal-900">Other</span>
+                  </label>
+                </div>
+
+                <!-- Custom Other Scope Input -->
+                <div id="other-scope-wrapper" class="hidden mt-3 transition-all">
+                  <input
+                    type="text"
+                    id="other-scope-text"
+                    placeholder="Describe your custom scope..."
+                    class="w-full px-4 py-3 rounded-lg border border-neutral-300 bg-neutral-50 text-charcoal-900 text-sm font-medium focus:bg-white focus:outline-none focus:border-redline focus:ring-1 focus:ring-redline transition-colors"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="project-details" class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
+                  Project Details *
+                </label>
+                <textarea
+                  id="project-details"
+                  name="details"
+                  rows="4"
+                  required
+                  placeholder="Tell us about your timeline, property, or renovation goals..."
+                  class="w-full px-4 py-3.5 rounded-lg border border-neutral-300 bg-neutral-50 text-charcoal-900 font-medium focus:bg-white focus:outline-none focus:border-redline focus:ring-1 focus:ring-redline transition-colors"
+                ></textarea>
+              </div>
+
+              <!-- Email & Text Dispatch Buttons -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
+                <button
+                  type="submit"
+                  data-method="email"
+                  class="w-full bg-redline hover:bg-redline-dark text-white font-display font-bold text-base tracking-wide py-4 px-6 rounded-lg transition-colors duration-200 shadow-md"
+                >
+                  Send via Email
+                </button>
+                <button
+                  type="submit"
+                  data-method="text"
+                  class="w-full bg-charcoal-900 hover:bg-charcoal-700 text-white font-display font-bold text-base tracking-wide py-4 px-6 rounded-lg transition-colors duration-200 shadow-md"
+                >
+                  Send via Text
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       8. FOOTER
+  ====================================================================== -->
+  <footer class="bg-charcoal-950 text-neutral-400 border-t border-neutral-800 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-6 pb-8 border-b border-neutral-800/80">
+        <div class="text-center lg:text-left">
+          <p class="font-display font-extrabold text-white text-lg tracking-tight">
+            Redline Building Solutions LLC
+          </p>
+          <p class="text-xs text-neutral-500 mt-1">
+            Longview, TX &bull; Residential Custom Home Building &amp; Remodeling
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <nav class="flex flex-wrap items-center justify-center gap-6 text-sm font-medium" aria-label="Footer Navigation">
+          <a href="#services" class="text-neutral-400 hover:text-white transition-colors">Services</a>
+          <a href="#showcase" class="text-neutral-400 hover:text-white transition-colors">Showcase</a>
+          <a href="#about" class="text-neutral-400 hover:text-white transition-colors">About</a>
+          <a href="#service-area" class="text-neutral-400 hover:text-white transition-colors">Service Area</a>
+          <a href="#contact" class="text-neutral-400 hover:text-white transition-colors">Contact</a>
+        </nav>
+
+        <!-- Direct Contact -->
+        <div class="flex flex-wrap items-center justify-center gap-4 text-sm">
+          <a href="tel:9033994446" class="text-neutral-300 hover:text-white transition-colors font-semibold">
+            903-399-4446
+          </a>
+          <span class="text-neutral-700">|</span>
+          <a href="mailto:redlinebuildingsolutionsllc@yahoo.com" class="text-neutral-300 hover:text-white transition-colors">
+            redlinebuildingsolutionsllc@yahoo.com
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-neutral-500">
+        <p>&copy; <span id="current-year"></span> Redline Building Solutions LLC. All rights reserved.</p>
+        <a
+          href="https://bradshawworks.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-neutral-400 hover:text-white transition-colors font-medium"
+        >
+          Site by Bradshawworks.com
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       LIGHTBOX MODAL FOR SHOWCASE IMAGES (IMAGE + CONTROLS ONLY, NO TEXT)
+  ====================================================================== -->
+  <div
+    id="lightbox-modal"
+    class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-sm flex items-center justify-center p-4 sm:p-8"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Project Image Viewer"
+  >
+    <!-- Close Button -->
+    <button
+      id="lightbox-close"
+      type="button"
+      class="absolute top-5 right-5 z-10 p-3 rounded-lg bg-white/10 hover:bg-redline text-white transition-colors focus:outline-none focus:ring-2 focus:ring-white"
+      aria-label="Close image viewer"
+    >
+      <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Previous Image Button -->
+    <button
+      id="lightbox-prev"
+      type="button"
+      class="absolute left-3 sm:left-6 z-10 p-3 rounded-lg bg-white/10 hover:bg-redline text-white transition-colors focus:outline-none focus:ring-2 focus:ring-white"
+      aria-label="Previous image"
+    >
+      <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+      </svg>
+    </button>
+
+    <!-- Enlarged Image Only -->
+    <div class="max-w-5xl max-h-[85vh] flex items-center justify-center">
+      <img
+        id="lightbox-img"
+        src=""
+        alt=""
+        class="max-w-full max-h-[85vh] object-contain rounded-lg shadow-2xl select-none"
+      />
+    </div>
+
+    <!-- Next Image Button -->
+    <button
+      id="lightbox-next"
+      type="button"
+      class="absolute right-3 sm:right-6 z-10 p-3 rounded-lg bg-white/10 hover:bg-redline text-white transition-colors focus:outline-none focus:ring-2 focus:ring-white"
+      aria-label="Next image"
+    >
+      <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- =====================================================================
+       JAVASCRIPT: NAVIGATION, SCROLL ANIMATIONS, LIGHTBOX & FORM DISPATCH
+  ====================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Set Current Year in Footer
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // 2. Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function toggleMobileMenu(forceClose = false) {
+        if (!mobileMenu || !mobileMenuBtn) return;
+        const isCurrentlyOpen = !mobileMenu.classList.contains('hidden');
+        const shouldOpen = forceClose ? false : !isCurrentlyOpen;
+
+        mobileMenu.classList.toggle('hidden', !shouldOpen);
+        iconOpen.classList.toggle('hidden', shouldOpen);
+        iconClose.classList.toggle('hidden', !shouldOpen);
+        mobileMenuBtn.setAttribute('aria-expanded', String(shouldOpen));
+      }
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', () => toggleMobileMenu());
+      }
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => toggleMobileMenu(true));
+      });
+
+      // 3. Scroll-Triggered Stretching Animation for Red Lines, Service Dividers & Rows
+      const stretchLines = document.querySelectorAll('.redline-stretch');
+      const serviceDividers = document.querySelectorAll('.service-divider');
+      const serviceRows = document.querySelectorAll('.service-row');
+
+      if ('IntersectionObserver' in window) {
+        const lineObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, {
+          threshold: 0.15,
+          rootMargin: '0px 0px -20px 0px'
+        });
+
+        stretchLines.forEach(line => lineObserver.observe(line));
+        serviceDividers.forEach(divider => lineObserver.observe(divider));
+
+        const serviceObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry, idx) => {
+            if (entry.isIntersecting) {
+              setTimeout(() => {
+                entry.target.classList.add('is-visible');
+              }, idx * 70);
+              observer.unobserve(entry.target);
+            }
+          });
+        }, {
+          threshold: 0.15,
+          rootMargin: '0px 0px -30px 0px'
+        });
+
+        serviceRows.forEach(row => serviceObserver.observe(row));
+      } else {
+        stretchLines.forEach(line => line.classList.add('is-visible'));
+        serviceDividers.forEach(divider => divider.classList.add('is-visible'));
+        serviceRows.forEach(row => row.classList.add('is-visible'));
+      }
+
+      // 4. Showcase Lightbox Modal (Image Only + Prev/Next/Close Controls)
+      const showcaseImages = [
+        { src: 's1.jpg', fallback: 'https://placehold.co/1200x900/222226/FFFFFF?text=Project+1' },
+        { src: 's2.jpg', fallback: 'https://placehold.co/1200x900/222226/FFFFFF?text=Project+2' },
+        { src: 's3.jpg', fallback: 'https://placehold.co/1200x900/222226/FFFFFF?text=Project+3' },
+        { src: 's4.jpg', fallback: 'https://placehold.co/1200x900/222226/FFFFFF?text=Project+4' },
+        { src: 's5.jpg', fallback: 'https://placehold.co/1200x900/222226/FFFFFF?text=Project+5' },
+        { src: 's6.jpg', fallback: 'https://placehold.co/1200x900/222226/FFFFFF?text=Project+6' }
+      ];
+
+      const lightboxModal = document.getElementById('lightbox-modal');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxClose = document.getElementById('lightbox-close');
+      const lightboxPrev = document.getElementById('lightbox-prev');
+      const lightboxNext = document.getElementById('lightbox-next');
+      const showcaseItems = document.querySelectorAll('.showcase-item');
+      let currentImageIndex = 0;
+
+      function updateLightboxImage(index) {
+        currentImageIndex = (index + showcaseImages.length) % showcaseImages.length;
+        const item = showcaseImages[currentImageIndex];
+        lightboxImg.onerror = () => {
+          lightboxImg.onerror = null;
+          lightboxImg.src = item.fallback;
+        };
+        lightboxImg.src = item.src;
+      }
+
+      function openLightbox(index) {
+        updateLightboxImage(index);
+        lightboxModal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        lightboxModal.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+
+      showcaseItems.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const idx = parseInt(btn.getAttribute('data-index'), 10) || 0;
+          openLightbox(idx);
+        });
+      });
+
+      if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+      if (lightboxPrev) lightboxPrev.addEventListener('click', () => updateLightboxImage(currentImageIndex - 1));
+      if (lightboxNext) lightboxNext.addEventListener('click', () => updateLightboxImage(currentImageIndex + 1));
+
+      if (lightboxModal) {
+        lightboxModal.addEventListener('click', (e) => {
+          if (e.target === lightboxModal) {
+            closeLightbox();
+          }
+        });
+      }
+
+      document.addEventListener('keydown', (e) => {
+        if (!lightboxModal || lightboxModal.classList.contains('hidden')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') updateLightboxImage(currentImageIndex - 1);
+        if (e.key === 'ArrowRight') updateLightboxImage(currentImageIndex + 1);
+      });
+
+      // 5. Multi-Select Project Scope Buttons & Email / Text Dispatch
+      const scopeCheckboxes = document.querySelectorAll('.scope-checkbox');
+      const otherScopeCheckbox = document.getElementById('scope-other-checkbox');
+      const otherScopeWrapper = document.getElementById('other-scope-wrapper');
+      const otherScopeText = document.getElementById('other-scope-text');
+
+      scopeCheckboxes.forEach(checkbox => {
+        checkbox.addEventListener('change', () => {
+          const chip = checkbox.closest('.scope-chip');
+          const box = chip.querySelector('.scope-box');
+          const checkIcon = chip.querySelector('.scope-check');
+
+          if (checkbox.checked) {
+            chip.classList.remove('border-neutral-300', 'bg-neutral-50');
+            chip.classList.add('border-redline', 'bg-redline-light');
+            box.classList.remove('border-neutral-400');
+            box.classList.add('border-redline', 'bg-redline');
+            checkIcon.classList.remove('hidden');
+          } else {
+            chip.classList.add('border-neutral-300', 'bg-neutral-50');
+            chip.classList.remove('border-redline', 'bg-redline-light');
+            box.classList.add('border-neutral-400');
+            box.classList.remove('border-redline', 'bg-redline');
+            checkIcon.classList.add('hidden');
+          }
+
+          if (checkbox === otherScopeCheckbox && otherScopeWrapper) {
+            otherScopeWrapper.classList.toggle('hidden', !checkbox.checked);
+            if (checkbox.checked && otherScopeText) {
+              otherScopeText.focus();
+            }
+          }
+        });
+      });
+
+      const contactForm = document.getElementById('contact-form');
+      const formFeedback = document.getElementById('form-feedback');
+      const feedbackTitle = document.getElementById('feedback-title');
+      const feedbackMessage = document.getElementById('feedback-message');
+
+      if (contactForm) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const submitter = e.submitter;
+          const method = submitter ? submitter.getAttribute('data-method') : 'email';
+
+          const name = document.getElementById('client-name').value.trim();
+          const phone = document.getElementById('client-phone').value.trim();
+          const city = document.getElementById('client-city').value.trim();
+          const details = document.getElementById('project-details').value.trim();
+
+          const selectedScopes = Array.from(scopeCheckboxes)
+            .filter(cb => cb.checked)
+            .map(cb => {
+              if (cb.value === 'Other' && otherScopeText && otherScopeText.value.trim()) {
+                return `Other (${otherScopeText.value.trim()})`;
+              }
+              return cb.value;
+            });
+
+          const scopeSummary = selectedScopes.length > 0 ? selectedScopes.join(', ') : 'General Inquiry';
+
+          const formattedMessage =
+            `Name: ${name}\n` +
+            `Phone: ${phone}\n` +
+            `City / Community: ${city}\n` +
+            `Project Scope: ${scopeSummary}\n\n` +
+            `Project Details:\n${details}`;
+
+          formFeedback.classList.remove('hidden');
+
+          if (method === 'text') {
+            feedbackTitle.textContent = 'Text Message Ready';
+            feedbackMessage.innerHTML = 'Opening your messaging app to text <a href="tel:9033994446" class="underline font-bold">903-399-4446</a> with your project details.';
+            const smsBody = encodeURIComponent(`Redline Building Solutions Inquiry\n${formattedMessage}`);
+            window.location.href = `sms:9033994446?&body=${smsBody}`;
+          } else {
+            feedbackTitle.textContent = 'Email Inquiry Ready';
+            feedbackMessage.innerHTML = 'Opening your email client addressed to <span class="font-semibold">redlinebuildingsolutionsllc@yahoo.com</span>.';
+            const subject = encodeURIComponent(`Project Inquiry (${scopeSummary}) - ${name} (${city})`);
+            const body = encodeURIComponent(formattedMessage);
+            window.location.href = `mailto:redlinebuildingsolutionsllc@yahoo.com?subject=${subject}&body=${body}`;
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
